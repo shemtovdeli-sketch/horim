@@ -597,7 +597,7 @@ var HE = {
   },
 
   steps: [
-    { n:"1", t:"שלוש אספקות בשבוע", d:"ביום שני, ברביעי ובשישי — עד בית ההורה, בכתובת שתמסרו לנו." },
+    { n:"1", t:"שלוש אספקות בשבוע", d:"ביום ראשון, בשלישי ובחמישי — עד בית ההורה, בכתובת שתמסרו לנו." },
     { n:"2", t:"שתי ארוחות בכל אספקה", d:"ארוחות מוכנות מתפריט המעדנייה, עם תוספות. חמות, מסודרות, מוכנות לחימום." },
     { n:"3", t:"תשלום חודש מראש", d:"13 אספקות בחודש בתשלום אחד מראש — נוח ומסודר, בלי לשלם בכל משלוח." }
   ],
@@ -606,7 +606,7 @@ var HE = {
     title: "לא צריך לבחור כל יום",
     sub: "התפריט פשוט — בלי התעסקות",
     points: [
-      { t:"תפריט שבועי קבוע של השף", d:"אנחנו קובעים תפריט מגוון ומאוזן, מתחלף במחזור של 4 שבועות — כך שלא חוזרים על אותו אוכל." },
+      { t:"תפריט שבועי קבוע שלנו", d:"אנחנו קובעים תפריט מגוון ומאוזן, מתחלף במחזור של 4 שבועות — כך שלא חוזרים על אותו אוכל." },
       { t:"קובעים העדפות פעם אחת", d:"בוחרים כמות, ימים ומה לא אוהבים — ואם בא לכם, גם עיקרית לכל יום בשבוע. פעם אחת, וזה חוזר כל החודש." },
       { t:"רוצים לשנות? בקליק", d:"אפשר להחליף מנה או לדלג על שבוע דרך וואטסאפ — אבל ברירת המחדל כבר מסודרת בשבילכם." },
       { t:"תפריט חודשי על המקרר", d:"שולחים תפריט מודפס וברור לחודש, לתלות על המקרר — תמיד יודעים מה מגיע." }
@@ -618,7 +618,8 @@ var HE = {
     items: [
       "הורים שחיים לבד או זוג מבוגר שכבר לא מבשל",
       "ילדים שרוצים לדעת שלהורים יש אוכל חם בבית — גם מרחוק",
-      "מי שבתקופת החלמה, או שפשוט קשה לו לעמוד במטבח"
+      "מי שבתקופת החלמה, או שפשוט קשה לו לעמוד במטבח",
+      "מי שרוצה אוכל ביתי לעצמו בקלות, בלי טרחה — לבית או למשרד"
     ]
   },
 
@@ -627,13 +628,13 @@ var HE = {
     sub: "קובעים העדפות פעם אחת — ומכאן זה מסודר. הכול מתפריט המעדנייה.",
     cols: [
       { label:"עיקריות לבחירה", items:["שוקיים","שניצל","קציצות עוף","קציצות בקר","פילה סלמון","פילה מושט"] },
-      { label:"תוספות לבחירה", items:["אורז לבן","קוסקוס","שעועית ירוקה","אפונה","תפוח אדמה אפוי"] }
+      { label:"תוספות לבחירה", items:["אורז לבן","קוסקוס","פתיתים","כוסמת","שעועית ירוקה","אפונה","תפוח אדמה אפוי"] }
     ],
     extrasHead: "בחבילות הגדולות — מתווסף גם:",
     extras: [
       { t:"מרקים", items:"עוף · ירקות · אפונה", tier:"ממסלול מלאה" },
       { t:"מאפים וממולאים", items:"פשטידה · בלינצ׳ס · ורניקעס · ממולאים", tier:"ממסלול מלאה" },
-      { t:"מנות הבית", items:"גפילטע פיש · רגל קרושה", tier:"במסלול שם טוב" }
+      { t:"מנות הבית", items:"גפילטע פיש · רגל קרושה · חמין", tier:"במסלול שם טוב" }
     ]
   },
   dishesNote: "התפריט מתחלף במחזור של 4 שבועות — לא חוזרים על אותו אוכל.",
@@ -647,7 +648,7 @@ var HE = {
     plans: [
       { id:"basis", name:"בסיס", tagline:"ארוחה קטנה", feats:["עיקרית 100–120 ג׳ + תוספת","סלט 150 מ״ל","מרק — בתוספת"], prices:PRICE_PLANS.basis },
       { id:"full", name:"מלאה", tagline:"ארוחה מלאה", feats:["עיקרית 150–180 ג׳ + 2 תוספות","סלט 270 מ״ל + מרק כלול","מאפה או ממולא לבחירה"], prices:PRICE_PLANS.full, feat:true },
-      { id:"shemtov", name:"שם טוב", tagline:"ארוחה מורחבת", feats:["עיקרית 180–220 ג׳ + 2 תוספות","2 סלטים 270 מ״ל + מרק","מנות הבית: גפילטע פיש, רגל קרושה"], prices:PRICE_PLANS.shemtov }
+      { id:"shemtov", name:"שם טוב", tagline:"ארוחה מורחבת", feats:["עיקרית 180 ג׳ + 2 תוספות","2 סלטים 270 מ״ל + מרק","מנות הבית: גפילטע פיש, רגל קרושה, חמין"], prices:PRICE_PLANS.shemtov }
     ],
     fromPrice: 1290,
     disclaimer: "המחירים כוללים מע״מ ומשלוחים. הכמות, הימים והכתובת נקבעים בהצטרפות.",
@@ -675,10 +676,13 @@ var HE = {
   ],
 
   faq: [
-    { q:"צריך לבחור מנה לכל יום?", a:"לא חובה. ברירת המחדל היא תפריט שבועי של השף, מתחלף במחזור חודשי. מי שרוצה שליטה — בוחר עיקרית לכל יום בשבוע פעם אחת, וזה חוזר לאורך כל החודש (בלי לסמן כל יום מחדש)." },
+    { q:"צריך לבחור מנה לכל יום?", a:"לא חובה. ברירת המחדל היא תפריט שבועי שלנו, מתחלף במחזור חודשי. מי שרוצה שליטה — בוחר עיקרית לכל יום בשבוע פעם אחת, וזה חוזר לאורך כל החודש (בלי לסמן כל יום מחדש)." },
     { q:"איך מחממים את האוכל?", a:"כל ארוחה ארוזה בנפרד ומסומנת, מוכנה לחימום. מארז שבת ארוז להתאמה לפלטה." },
     { q:"כמה זמן האוכל נשמר?", a:"הארוחות טריות ומקוררות; מומלץ לצרוך תוך מספר ימים לפי הסימון על האריזה." },
     { q:"אפשר לדלג שבוע או לעצור?", a:"כן. מודיעים לנו מראש בוואטסאפ, ומסדרים — בלי התחייבות לחודשים." },
+    { q:"אפשר לשנות מנות או כמות באמצע החודש?", a:"כן. החלפת מנה, שינוי כמות, דילוג על יום או הוספת ימים — מודיעים לנו בוואטסאפ מראש, וזה נכנס מהאספקה הקרובה. ההעדפות שקבעתם ממשיכות אוטומטית עד שתעדכנו." },
+    { q:"איך נדע שההורה קיבל את המשלוח?", a:"השליח מגיע ביום, מוסר את הארוחות ביד ושולח אישור מסירה בוואטסאפ. אם ההורה לא עונה לדלת — ניצור קשר ונעדכן אתכם, ולא משאירים אוכל בחוץ." },
+    { q:"אפשר פחות ימים בשבוע?", a:"המסלולים הקבועים הם 5 או 7 ימים. רוצים פחות ימים או היקף אחר? דברו איתנו ונתאים לכם אישית." },
     { q:"יש התאמה לאלרגיות או לאוכל רך?", a:"מסמנים מנות רכות ללעיסה, ואפשר לציין בהצטרפות העדפות ורגישויות. לצרכים רפואיים (סוכרת, כליות, קושי בבליעה) — נתאם אתכם אישית." },
     { q:"לאילו אזורים מגיעים?", a:"נתאם אתכם את אזור החלוקה והימים בעת ההצטרפות." }
   ],
@@ -703,15 +707,15 @@ var HE = {
 
 # על המנוי (הנושא כאן)
 - מה זה: מנוי חודשי של ארוחות ביתיות חמות, מגיע עד הבית. אפשר להורים, לילדים, או לעצמכם — ואפשר להזמין ולשלם מרחוק עבור הורה.
-- אספקה: 3 פעמים בשבוע (שני, רביעי, שישי), 2 ארוחות בכל אספקה. האוכל מגיע מקורר, ארוז ומסומן לכל ארוחה, מוכן לחימום.
+- אספקה: 3 פעמים בשבוע (ראשון, שלישי, חמישי), 2 ארוחות בכל אספקה. האוכל מגיע מקורר, ארוז ומסומן לכל ארוחה, מוכן לחימום.
 - מסלולים (מחיר לחודש, כולל מע"מ ומשלוחים):
   • בסיס — עיקרית 100–120 ג' + תוספת + סלט 150 מ"ל (מרק בתוספת). 5 ימים 1,290 ₪ · 7 ימים 1,800 ₪.
   • מלאה — עיקרית 150–180 ג' + 2 תוספות + סלט 270 מ"ל + מרק + מאפה/ממולא לבחירה. 5 ימים 1,870 ₪ · 7 ימים 2,630 ₪.
-  • שם טוב — עיקרית 180–220 ג' + 2 תוספות + 2 סלטים 270 מ"ל + מרק + מנות הבית (גפילטע/רגל קרושה). 5 ימים 2,160 ₪ · 7 ימים 3,030 ₪.
-- איך בוחרים מנות: ברירת המחדל — תפריט שבועי של השף שמתחלף במחזור חודשי (אפס התעסקות). מי שרוצה שליטה — בוחר עיקרית לכל יום בשבוע פעם אחת, וזה חוזר כל החודש. לא צריך לבחור כל יום מחדש לכל החודש.
+  • שם טוב — עיקרית 180 ג' + 2 תוספות + 2 סלטים 270 מ"ל + מרק + מנות הבית (גפילטע/רגל קרושה, חמין). 5 ימים 2,160 ₪ · 7 ימים 3,030 ₪.
+- איך בוחרים מנות: ברירת המחדל — תפריט שבועי שלנו שמתחלף במחזור חודשי (אפס התעסקות). מי שרוצה שליטה — בוחר עיקרית לכל יום בשבוע פעם אחת, וזה חוזר כל החודש. לא צריך לבחור כל יום מחדש לכל החודש.
 - עיקריות לבחירה: שוקיים, שניצל, קציצות עוף, קציצות בקר, פילה סלמון, פילה מושט.
-- תוספות לבחירה: אורז לבן, קוסקוס, שעועית ירוקה, אפונה, תפוח אדמה אפוי.
-- בחבילות הגדולות נוספים גם: מרקים (עוף/ירקות/אפונה), מאפים וממולאים (פשטידה/בלינצ'ס/ורניקעס/ממולאים), ומנות הבית (גפילטע פיש/רגל קרושה).
+- תוספות לבחירה: אורז לבן, קוסקוס, פתיתים, כוסמת, שעועית ירוקה, אפונה, תפוח אדמה אפוי.
+- בחבילות הגדולות נוספים גם: מרקים (עוף/ירקות/אפונה), מאפים וממולאים (פשטידה/בלינצ'ס/ורניקעס/ממולאים), ומנות הבית (גפילטע פיש/רגל קרושה, חמין).
 - הטבות הצטרפות: שבוע ראשון — המשלוחים חינם. אחריות 3 ימים: לא התחברתם ב-3 הימים הראשונים? עוצרים ומחזירים על כל מה שעוד לא נשלח. בלי התחייבות לחודשים — אפשר לדלג שבוע או לעצור בתיאום מראש.
 - איך מצטרפים: ממלאים את טופס ההצטרפות בדף (הכפתור "להצטרפות למנוי"), או בוואטסאפ 054-2178860, או בטלפון 079-6999148. את הימים, האזור והכתובת מתאמים בהצטרפות.
 
@@ -777,7 +781,7 @@ var HE = {
       tier: "מסלול",
       daysQ: "כמה ימים בשבוע",
       mode: "איך לבחור מנות?",
-      modeChef: "תנו לשף להחליט",
+      modeChef: "תנו לנו להחליט",
       modePick: "אני בוחר/ת עיקרית לכל יום",
       modeHint: "הבחירה חוזרת בכל שבוע לאורך החודש — אפשר לשנות מתי שרוצים.",
       weekLabel: "העיקרית לכל יום",
@@ -786,7 +790,7 @@ var HE = {
       allergies: "אלרגיות / הערות", allergiesPh: "רגישויות, מנות שלא אוהבים, מתי להתחיל…",
       send: "שליחה בוואטסאפ",
       pickChoose: "— בחירה —",
-      chefSurprise: "הפתעת השף",
+      chefSurprise: "הפתעת המטבח",
       validate: "נא למלא שם וטלפון תקין"
     },
     waSummary: {
@@ -799,7 +803,7 @@ var HE = {
       perMonth: "לחודש",
       mainEachDay: "עיקרית לכל יום (חוזר כל שבוע):",
       menuByDay: "בחירת מנות: לכל יום (יושלם בטלפון)",
-      menuChef: "בחירת מנות: תפריט השף",
+      menuChef: "בחירת מנות: התפריט שלנו",
       prefs: "העדפות",
       notes: "הערות"
     }
@@ -862,7 +866,7 @@ var EN = {
   },
 
   steps: [
-    { n:"1", t:"Three deliveries a week", d:"On Monday, Wednesday and Friday — to the parent's home, at the address you give us." },
+    { n:"1", t:"Three deliveries a week", d:"On Sunday, Tuesday and Thursday — to the parent's home, at the address you give us." },
     { n:"2", t:"Two meals per delivery", d:"Ready meals from the deli menu, with sides. Hot, neatly packed, ready to reheat." },
     { n:"3", t:"Pay a month ahead", d:"13 deliveries a month in a single advance payment — simple and tidy, no paying at every delivery." }
   ],
@@ -871,7 +875,7 @@ var EN = {
     title: "No need to choose every day",
     sub: "The menu is simple — no fuss",
     points: [
-      { t:"A fixed weekly chef's menu", d:"We set a varied, balanced menu that rotates on a 4-week cycle — so you never get the same meal twice." },
+      { t:"A fixed weekly menu", d:"We set a varied, balanced menu that rotates on a 4-week cycle — so you never get the same meal twice." },
       { t:"Set your preferences once", d:"Pick the quantity, the days and what you don't like — and if you wish, a main dish for each day of the week. Once, and it repeats all month." },
       { t:"Want to change? One tap", d:"You can swap a dish or skip a week over WhatsApp — but the default is already arranged for you." },
       { t:"A monthly menu for the fridge", d:"We send a clear printed menu for the month to hang on the fridge — you always know what's coming." }
@@ -883,7 +887,8 @@ var EN = {
     items: [
       "Parents living alone, or an older couple that no longer cooks",
       "Children who want to know their parents have a hot meal at home — even from afar",
-      "Anyone recovering, or who simply finds it hard to stand in the kitchen"
+      "Anyone recovering, or who simply finds it hard to stand in the kitchen",
+      "Anyone who simply wants easy home-style food for themselves — at home or at the office"
     ]
   },
 
@@ -892,13 +897,13 @@ var EN = {
     sub: "Set your preferences once — and from there it's arranged. Everything from the deli menu.",
     cols: [
       { label:"Mains to choose from", items:["Chicken drumsticks","Schnitzel","Chicken patties","Beef patties","Salmon fillet","Tilapia fillet"] },
-      { label:"Sides to choose from", items:["White rice","Couscous","Green beans","Peas","Baked potato"] }
+      { label:"Sides to choose from", items:["White rice","Couscous","Ptitim","Buckwheat","Green beans","Peas","Baked potato"] }
     ],
     extrasHead: "In the larger plans — also added:",
     extras: [
       { t:"Soups", items:"Chicken · vegetable · pea", tier:"From the Full plan" },
       { t:"Pastries & stuffed dishes", items:"Quiche · blintzes · vareniki · stuffed vegetables", tier:"From the Full plan" },
-      { t:"House specialties", items:"Gefilte fish · jellied calf's foot", tier:"In the Shem Tov plan" }
+      { t:"House specialties", items:"Gefilte fish · jellied calf's foot · cholent", tier:"In the Shem Tov plan" }
     ]
   },
   dishesNote: "The menu rotates on a 4-week cycle — you never get the same meal twice.",
@@ -912,7 +917,7 @@ var EN = {
     plans: [
       { id:"basis", name:"Basic", tagline:"A light meal", feats:["Main 100–120 g + one side","Salad 150 ml","Soup — add-on"], prices:PRICE_PLANS.basis },
       { id:"full", name:"Full", tagline:"A full meal", feats:["Main 150–180 g + 2 sides","Salad 270 ml + soup included","Pastry or stuffed dish of choice"], prices:PRICE_PLANS.full, feat:true },
-      { id:"shemtov", name:"Shem Tov", tagline:"An extended meal", feats:["Main 180–220 g + 2 sides","2 salads 270 ml + soup","House specialties: gefilte fish, jellied calf's foot"], prices:PRICE_PLANS.shemtov }
+      { id:"shemtov", name:"Shem Tov", tagline:"An extended meal", feats:["Main 180 g + 2 sides","2 salads 270 ml + soup","House specialties: gefilte fish, jellied calf's foot, cholent"], prices:PRICE_PLANS.shemtov }
     ],
     fromPrice: 1290,
     disclaimer: "Prices include VAT and delivery. Quantity, days and address are set when you join.",
@@ -940,10 +945,13 @@ var EN = {
   ],
 
   faq: [
-    { q:"Do I have to choose a dish for every day?", a:"Not necessarily. The default is a weekly chef's menu that rotates monthly. Those who want control pick a main for each day of the week once, and it repeats through the whole month (no marking each day again)." },
+    { q:"Do I have to choose a dish for every day?", a:"Not necessarily. The default is a weekly menu that rotates monthly. Those who want control pick a main for each day of the week once, and it repeats through the whole month (no marking each day again)." },
     { q:"How do I reheat the food?", a:"Each meal is packed separately and labeled, ready to reheat. The Shabbat box is packed to suit a hotplate." },
     { q:"How long does the food keep?", a:"The meals are fresh and chilled; we recommend eating them within a few days, per the label on the packaging." },
     { q:"Can I skip a week or pause?", a:"Yes. Let us know in advance on WhatsApp and we'll arrange it — no monthly commitment." },
+    { q:"Can I change dishes or quantity mid-month?", a:"Yes. Swapping a dish, changing quantity, skipping a day or adding days — just let us know on WhatsApp in advance, and it takes effect from the next delivery. Your saved preferences continue automatically until you update them." },
+    { q:"How will we know the parent received the delivery?", a:"The courier comes during the day, hands over the meals in person and sends a delivery confirmation on WhatsApp. If the parent doesn't answer the door, we'll contact you and update you — we don't leave food outside." },
+    { q:"Can I do fewer days a week?", a:"The fixed plans are 5 or 7 days. Want fewer days or a different scope? Talk to us and we'll tailor it for you." },
     { q:"Is there an option for allergies or soft food?", a:"We mark dishes that are soft to chew, and you can note preferences and sensitivities when you join. For medical needs (diabetes, kidney, difficulty swallowing) — we'll arrange it with you personally." },
     { q:"Which areas do you deliver to?", a:"We'll arrange the delivery area and days with you when you join." }
   ],
@@ -968,15 +976,15 @@ var EN = {
 
 # About the subscription (the topic here)
 - What it is: a monthly subscription of warm home-cooked meals, delivered to the door. For parents, for children, or for yourself — and you can order and pay remotely for a parent.
-- Delivery: 3 times a week (Monday, Wednesday, Friday), 2 meals per delivery. The food arrives chilled, packed and labeled per meal, ready to reheat.
+- Delivery: 3 times a week (Sunday, Tuesday, Thursday), 2 meals per delivery. The food arrives chilled, packed and labeled per meal, ready to reheat.
 - Plans (price per month, incl. VAT & delivery):
   • Basic — main 100–120 g + one side + salad 150 ml (soup add-on). 5 days ₪1,290 · 7 days ₪1,800.
   • Full — main 150–180 g + 2 sides + salad 270 ml + soup + pastry/stuffed dish of choice. 5 days ₪1,870 · 7 days ₪2,630.
-  • Shem Tov — main 180–220 g + 2 sides + 2 salads 270 ml + soup + house specialties (gefilte/jellied calf's foot). 5 days ₪2,160 · 7 days ₪3,030.
-- How dishes are chosen: default — a weekly chef's menu that rotates monthly (zero fuss). Those who want control pick a main for each day of the week once, and it repeats all month. No need to re-choose every day for the whole month.
+  • Shem Tov — main 180 g + 2 sides + 2 salads 270 ml + soup + house specialties (gefilte/jellied calf's foot, cholent). 5 days ₪2,160 · 7 days ₪3,030.
+- How dishes are chosen: default — a weekly menu that rotates monthly (zero fuss). Those who want control pick a main for each day of the week once, and it repeats all month. No need to re-choose every day for the whole month.
 - Mains to choose from: chicken drumsticks, schnitzel, chicken patties, beef patties, salmon fillet, tilapia fillet.
-- Sides to choose from: white rice, couscous, green beans, peas, baked potato.
-- The larger plans also add: soups (chicken/vegetable/pea), pastries & stuffed dishes (quiche/blintzes/vareniki/stuffed vegetables), and house specialties (gefilte fish/jellied calf's foot).
+- Sides to choose from: white rice, couscous, ptitim, buckwheat, green beans, peas, baked potato.
+- The larger plans also add: soups (chicken/vegetable/pea), pastries & stuffed dishes (quiche/blintzes/vareniki/stuffed vegetables), and house specialties (gefilte fish/jellied calf's foot, cholent).
 - Joining perks: first week — delivery free. 3-day guarantee: not for you within the first 3 days? We stop and refund everything not yet delivered. No monthly commitment — you can skip a week or pause with advance notice.
 - How to join: fill out the join form on the page (the "Subscribe" button), or on WhatsApp 054-2178860, or by phone 079-6999148. Days, area and address are arranged when you join.
 
@@ -1042,7 +1050,7 @@ var EN = {
       tier: "Plan",
       daysQ: "How many days a week",
       mode: "How to choose dishes?",
-      modeChef: "Let the chef decide",
+      modeChef: "Let us decide",
       modePick: "I'll pick a main for each day",
       modeHint: "The choice repeats every week through the month — change it whenever you like.",
       weekLabel: "The main for each day",
@@ -1051,7 +1059,7 @@ var EN = {
       allergies: "Allergies / notes", allergiesPh: "Sensitivities, dishes you dislike, when to start…",
       send: "Send on WhatsApp",
       pickChoose: "— choose —",
-      chefSurprise: "Chef's surprise",
+      chefSurprise: "Kitchen's surprise",
       validate: "Please enter a valid name and phone"
     },
     waSummary: {
@@ -1064,7 +1072,7 @@ var EN = {
       perMonth: "per month",
       mainEachDay: "Main for each day (repeats weekly):",
       menuByDay: "Dish selection: per day (to be finalized by phone)",
-      menuChef: "Dish selection: chef's menu",
+      menuChef: "Dish selection: our menu",
       prefs: "Preferences",
       notes: "Notes"
     }
@@ -1494,7 +1502,7 @@ function botSend(text){
 var joinMode="chef", joinDays=selDays;
 function days(){ return (S.ui&&S.ui.days)||["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"]; }
 function dayList(){ return days().slice(0,(+joinDays===5)?5:7); }
-function mainsList(){ var cs=((S.menu||{}).cols||[]); var chef=(S.ui&&S.ui.join&&S.ui.join.chefSurprise)||"הפתעת השף"; return (cs[0]&&cs[0].items) ? cs[0].items.concat([chef]) : [chef]; }
+function mainsList(){ var cs=((S.menu||{}).cols||[]); var chef=(S.ui&&S.ui.join&&S.ui.join.chefSurprise)||"הפתעת המטבח"; return (cs[0]&&cs[0].items) ? cs[0].items.concat([chef]) : [chef]; }
 function buildWeek(){
   var box=$("#jWeek"); if(!box) return;
   var mains=mainsList(), J=(S.ui&&S.ui.join)||{};
