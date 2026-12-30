@@ -1431,12 +1431,19 @@ var botTurns=null, botSampleFn=null, botTried=false, botOpened=false, botBusy=fa
 function botGetSample(){
   if(botTried) return Promise.resolve(botSampleFn);
   botTried=true;
-  try{
-    if(window.claude && window.claude.use){
-      return Promise.resolve(window.claude.use("sample")).then(function(f){ botSampleFn=f||null; return botSampleFn; }, function(){ botSampleFn=null; return null; });
-    }
-  }catch(e){}
-  return Promise.resolve(null);
+  /* מחובר למוח המרכזי של "שם טוב" (base44 · siteChat) — אותו מוח של אתר ההזמנות והאירועים */
+  botSampleFn = function(turns, opts){
+    var vid; try{ vid=localStorage.getItem("shemtov_visitor"); if(!vid){ vid="hr-"+Math.random().toString(36).slice(2,10); localStorage.setItem("shemtov_visitor",vid); } }catch(e){ vid="hr-anon"; }
+    var ctl = window.AbortController ? new AbortController() : null;
+    var to = setTimeout(function(){ if(ctl) ctl.abort(); }, 25000);
+    return fetch("https://vesper-11028d75.base44.app/functions/siteChat",{
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({messages:turns, visitor:vid, source:"horim"}),
+      signal: ctl?ctl.signal:undefined
+    }).then(function(r){ clearTimeout(to); if(!r.ok) throw 0; return r.json(); })
+      .then(function(d){ var rep=String(d.reply||"").trim(); if(!rep) throw 0; return {text:rep}; });
+  };
+  return Promise.resolve(botSampleFn);
 }
 function botAddMsg(who, text){
   var m=$("#botMsgs"); if(!m) return null;
